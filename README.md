@@ -5,11 +5,12 @@
   <!-- <div>PhD candidate in Information Systems at <strong>University of Geneva</strong> in Geneva, Switzerland</div>
   <div>Ex-machine learning and systems research intern at <strong>Nokia Bell-Labs</strong> in Paris, France</div>
   <div> MSc gradute in Telecommunication Engineering from <strong>Politecnic University of Milan</strong>, Italy</div> -->
-  <div>
-    <a href="https://sajadh76.github.io/">Personal Website</a> | 
-    <a href="https://www.linkedin.com/in/sajadh76/">LinkedIn</a> | 
-    <a href="https://scholar.google.com/citations?user=KvSyQNEAAAAJ&hl=en">Google Scholar</a>
-  </div>
+  <p align="center">
+    <a href="https://sajadh76.github.io/"><img src="icons/website.png" alt="Website"></a>
+    <a href="https://scholar.google.com/citations?user=KvSyQNEAAAAJ&hl=en"><img src="icons/google-scholar.png" alt="Google Scholar"></a>
+    <a href="https://www.linkedin.com/in/sajadh76/"><img src="icons/linkedin.png" alt="LinkedIn"></a>
+    <a href="mailto:sajad.hamzenejadi@unige.ch"><img src="icons/email.png" alt="Email"></a>
+  </p>
 </div>
 
 
